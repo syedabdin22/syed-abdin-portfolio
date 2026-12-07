@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" id="themeColor" content="#ffffff" />
+<meta name="description" content="Syed Zain Ul Abdin — Senior Data Analyst based in Bengaluru. Data Analyst II at bswift, with a background in risk modelling, reporting and quality at AXA XL and Goldman Sachs." />
+<link rel="icon" href="data:," />
+<title>Syed Zain Ul Abdin — Senior Data Analyst</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root, :root[data-theme="light"]{
+    color-scheme: light;
+    --bg:#edf3f0;
+    --panel:#ffffff;
+    --panel-2:#dde9e3;
+    --ink:#0a2126;
+    --muted:#3d585d;
+    --line:#b9cdc4;
+    --teal:#0a5a50;
+    --teal-deep:#06332f;
+    --copper:#a84a10;
+    --copper-soft:#f8e2cd;
+    --mint:#a8d8c3;
+    --sidebar-bg:#ffffff;
+    --sidebar-ink:#0a2126;
+    --sidebar-muted:#435f63;
+    --sidebar-accent:#a84a10;
+    --sidebar-role:#0a5a50;
+    --sidebar-line:#c8d8d1;
+    --sidebar-hover:#e4efe9;
+    --sidebar-card:#f2f7f4;
+    --contact-bg:#06332f;
+    --contact-ink:#f2f8f5;
+    --contact-muted:#bcd6cc;
+    --contact-accent:#f0a56b;
+    --contact-line:rgba(188,214,204,.38);
+    --contact-card:rgba(255,255,255,.05);
+    --contact-hover:rgba(255,255,255,.12);
+    --btn-bg:#06332f;
+    --btn-ink:#ffffff;
+    --btn-hover:#0a5a50;
+    --btn-border:#06332f;
+    --badge-bg:#06332f;
+    --badge-ink:#a8d8c3;
+    --focus:#a84a10;
+    --shadow:0 18px 40px rgba(6,51,47,.13);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --bg:#051417;
+    --panel:#0d2429;
+    --panel-2:#16333a;
+    --ink:#eff7f3;
+    --muted:#b7cdc6;
+    --line:#2c4d53;
+    --teal:#6fd3ba;
+    --teal-deep:#0a2f34;
+    --copper:#f09a5a;
+    --copper-soft:#43301e;
+    --mint:#1e5548;
+    --sidebar-bg:#07262d;
+    --sidebar-ink:#f2f8f5;
+    --sidebar-muted:#aec9c0;
+    --sidebar-accent:#f0a56b;
+    --sidebar-role:#8fe0c8;
+    --sidebar-line:rgba(174,201,192,.28);
+    --sidebar-hover:rgba(255,255,255,.09);
+    --sidebar-card:rgba(255,255,255,.05);
+    --contact-bg:#0a3036;
+    --contact-ink:#f2f8f5;
+    --contact-muted:#bcd6cc;
+    --contact-accent:#f0a56b;
+    --contact-line:rgba(188,214,204,.32);
+    --contact-card:rgba(255,255,255,.05);
+    --contact-hover:rgba(255,255,255,.12);
+    --btn-bg:#6fd3ba;
+    --btn-ink:#04211d;
+    --btn-hover:#8fe0c8;
+    --btn-border:#6fd3ba;
+    --badge-bg:#16424a;
+    --badge-ink:#8fe0c8;
+    --focus:#f0a56b;
+    --shadow:0 18px 44px rgba(0,0,0,.45);
+    }
+  }
+  :root[data-theme="dark"]{
+    color-scheme: dark;
+    --bg:#051417;
+    --panel:#0d2429;
+    --panel-2:#16333a;
+    --ink:#eff7f3;
+    --muted:#b7cdc6;
+    --line:#2c4d53;
+    --teal:#6fd3ba;
+    --teal-deep:#0a2f34;
+    --copper:#f09a5a;
+    --copper-soft:#43301e;
+    --mint:#1e5548;
+    --sidebar-bg:#07262d;
+    --sidebar-ink:#f2f8f5;
+    --sidebar-muted:#aec9c0;
+    --sidebar-accent:#f0a56b;
+    --sidebar-role:#8fe0c8;
+    --sidebar-line:rgba(174,201,192,.28);
+    --sidebar-hover:rgba(255,255,255,.09);
+    --sidebar-card:rgba(255,255,255,.05);
+    --contact-bg:#0a3036;
+    --contact-ink:#f2f8f5;
+    --contact-muted:#bcd6cc;
+    --contact-accent:#f0a56b;
+    --contact-line:rgba(188,214,204,.32);
+    --contact-card:rgba(255,255,255,.05);
+    --contact-hover:rgba(255,255,255,.12);
+    --btn-bg:#6fd3ba;
+    --btn-ink:#04211d;
+    --btn-hover:#8fe0c8;
+    --btn-border:#6fd3ba;
+    --badge-bg:#16424a;
+    --badge-ink:#8fe0c8;
+    --focus:#f0a56b;
+    --shadow:0 18px 44px rgba(0,0,0,.45);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none!important;animation:none!important}
+  }
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:17px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    transition:background .25s ease,color .25s ease;
+  }
+  :focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+  a{color:inherit}
+  button{font:inherit;cursor:pointer}
+  ::selection{background:var(--copper);color:var(--btn-ink)}
+
+  .layout{display:grid;grid-template-columns:360px minmax(0,1fr);min-height:100vh}
+
+  /* ---------- sidebar ---------- */
+  .side{
+    background:var(--sidebar-bg);color:var(--sidebar-ink);
+    border-right:1px solid var(--sidebar-line);
+    padding:44px 36px 36px;position:sticky;top:0;height:100vh;
+    display:flex;flex-direction:column;overflow-y:auto;
+    transition:background .25s ease,color .25s ease,border-color .25s ease;
+  }
+  .side-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:26px}
+  .theme-toggle{
+    display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:9px 15px;
+    border-radius:999px;border:1.5px solid var(--sidebar-line);
+    background:var(--sidebar-card);color:var(--sidebar-ink);
+    font-weight:700;font-size:14px;line-height:1;white-space:nowrap;
+    transition:background .18s,border-color .18s,color .18s;
+  }
+  .theme-toggle:hover{background:var(--sidebar-hover);border-color:var(--sidebar-accent)}
+  .theme-toggle svg{flex:0 0 auto;color:var(--sidebar-accent)}
+  .theme-toggle svg[hidden]{display:none}
+  .monogram{
+    width:64px;height:64px;border:2px solid var(--copper);border-radius:6px;
+    display:grid;place-items:center;flex:0 0 auto;
+    font-family:"Archivo",sans-serif;font-weight:900;font-size:24px;letter-spacing:.02em;color:var(--sidebar-ink);
+    background:var(--sidebar-card);
+  }
+  .side .hello{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--sidebar-muted);margin:0 0 8px}
+  .side h1{
+    font-family:"Archivo",sans-serif;font-weight:900;letter-spacing:-.02em;
+    font-size:clamp(34px,3.4vw,44px);line-height:1.05;margin:0 0 14px;color:var(--sidebar-ink);
+  }
+  .side .role{font-size:19px;font-weight:600;color:var(--sidebar-role);margin:0 0 6px;line-height:1.4}
+  .side .place{color:var(--sidebar-muted);margin:0 0 28px;font-size:15px}
+  .now{
+    border:1px solid var(--sidebar-line);border-radius:8px;padding:14px 16px;margin-bottom:30px;
+    background:var(--sidebar-card);
+  }
+  .now .tag{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--sidebar-accent);display:block;margin-bottom:5px}
+  .now p{margin:0;font-size:15px;line-height:1.55;color:var(--sidebar-ink)}
+  nav.side-nav{display:flex;flex-direction:column;gap:2px;margin-bottom:32px}
+  nav.side-nav a{
+    text-decoration:none;padding:10px 12px;border-radius:6px;min-height:44px;
+    display:flex;align-items:center;gap:12px;font-weight:600;font-size:15.5px;color:var(--sidebar-muted);
+    transition:background .18s,color .18s;
+  }
+  nav.side-nav a .n{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--sidebar-accent)}
+  nav.side-nav a:hover,nav.side-nav a.active{background:var(--sidebar-hover);color:var(--sidebar-ink)}
+  .side-contact{margin-top:auto;border-top:1px solid var(--sidebar-line);padding-top:22px;display:flex;flex-direction:column;gap:4px}
+  .side-contact a{
+    text-decoration:none;min-height:40px;display:flex;align-items:center;gap:10px;
+    font-size:15px;font-weight:600;color:var(--sidebar-ink);word-break:break-all;padding:6px 0;
+  }
+  .side-contact a:hover{color:var(--sidebar-ink);text-decoration:underline;text-underline-offset:4px}
+  .side-contact svg{flex:0 0 auto;color:var(--sidebar-accent)}
+
+  /* ---------- main ---------- */
+  main{padding:56px clamp(22px,5vw,72px) 40px;max-width:980px;width:100%}
+  section{scroll-margin-top:28px;margin-bottom:76px}
+  .sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:26px;border-bottom:2px solid var(--ink);padding-bottom:14px}
+  .sec-head .no{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--copper);font-weight:600}
+  .sec-head h2{font-family:"Archivo",sans-serif;font-weight:800;letter-spacing:-.015em;font-size:clamp(26px,3.4vw,36px);margin:0;line-height:1.15}
+
+  .intro{margin-bottom:64px}
+  .intro .kicker{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--copper);font-weight:600;margin:0 0 14px}
+  .intro h2{
+    font-family:"Archivo",sans-serif;font-weight:900;letter-spacing:-.025em;
+    font-size:clamp(38px,5.6vw,62px);line-height:1.04;margin:0 0 24px;max-width:14ch;
+  }
+  .intro h2 em{font-style:normal;color:var(--teal);box-shadow:inset 0 -.32em 0 var(--mint)}
+  .intro p{font-size:19px;color:var(--muted);max-width:62ch;margin:0 0 16px}
+  .intro p strong{color:var(--ink)}
+  .intro-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:12px 22px;
+    border-radius:6px;text-decoration:none;font-weight:700;font-size:16px;border:2px solid var(--btn-border);
+    transition:transform .15s,background .15s,color .15s;
+  }
+  .btn-solid{background:var(--btn-bg);color:var(--btn-ink)}
+  .btn-solid:hover{background:var(--btn-hover)}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--copper);color:var(--copper)}
+
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel);box-shadow:var(--shadow);transition:background .25s ease,border-color .25s ease}
+  .fact{padding:20px 18px}
+  .fact + .fact{border-left:1px solid var(--line)}
+  .fact .big{font-family:"Archivo",sans-serif;font-weight:800;font-size:21px;line-height:1.2;display:block;margin-bottom:4px}
+  .fact .small{font-size:13.5px;color:var(--muted);line-height:1.45;display:block}
+
+  /* skills */
+  .skill-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .skill-card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px 22px;box-shadow:var(--shadow);transition:background .25s ease,border-color .25s ease}
+  .skill-card h3{font-family:"Archivo",sans-serif;font-size:19px;font-weight:800;margin:0 0 6px;line-height:1.25}
+  .skill-card .desc{font-size:14.5px;color:var(--muted);margin:0 0 16px;line-height:1.55}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+  .chips li{
+    font-size:14px;font-weight:600;padding:7px 12px;border-radius:999px;
+    background:var(--panel-2);border:1px solid var(--line);line-height:1.3;
+  }
+  .chips li.hot{background:var(--copper-soft);border-color:transparent;color:var(--ink)}
+
+  /* companies worked in */
+  .companies-intro{color:var(--muted);margin:-8px 0 12px;max-width:62ch}
+  .current-intro{color:var(--muted);margin:-8px 0 20px;max-width:62ch}
+  .current-intro strong{color:var(--ink)}
+  .job.current-job{
+    background:var(--panel);border:1px solid var(--line);border-radius:10px;
+    padding:28px;box-shadow:var(--shadow);margin-bottom:52px;
+    transition:background .25s ease,border-color .25s ease;
+  }
+  .current-tag{
+    margin-left:auto;flex:0 0 auto;font-family:"IBM Plex Mono",monospace;
+    font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+    background:var(--copper-soft);color:var(--ink);
+    padding:6px 11px;border-radius:999px;line-height:1.3;
+  }
+  .company-head{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center;margin-bottom:14px}
+  .company-mark{
+    flex:0 0 auto;width:52px;height:52px;border-radius:8px;display:grid;place-items:center;
+    background:var(--badge-bg);color:var(--badge-ink);border:1px solid var(--line);
+    font-family:"Archivo",sans-serif;font-weight:900;font-size:17px;letter-spacing:.01em;
+    transition:background .25s ease,color .25s ease,border-color .25s ease;
+  }
+  .job{display:grid;grid-template-columns:150px minmax(0,1fr);gap:28px;padding:30px 0;border-bottom:1px solid var(--line)}
+  .job:first-of-type{padding-top:6px}
+  .job .when{font-family:"IBM Plex Mono",monospace;font-size:13.5px;color:var(--copper);font-weight:600;line-height:1.6;padding-top:5px}
+  .job h3{font-family:"Archivo",sans-serif;font-size:27px;font-weight:800;margin:0;line-height:1.2;letter-spacing:-.01em}
+  .job .org{font-weight:700;color:var(--teal);margin:3px 0 0;font-size:16.5px}
+  .job .lede{color:var(--muted);margin:0 0 14px;max-width:64ch}
+  .job ul{margin:0;padding:0;list-style:none}
+  .job li{position:relative;padding-left:22px;margin-bottom:9px;color:var(--ink);max-width:66ch}
+  .job li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:3px;background:var(--copper);border-radius:2px}
+  .tools{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+  .tools span{font-family:"IBM Plex Mono",monospace;font-size:12.5px;padding:5px 10px;border:1px dashed var(--line);border-radius:5px;color:var(--muted)}
+
+  /* education + certs */
+  .two-col{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:26px 24px;box-shadow:var(--shadow);transition:background .25s ease,border-color .25s ease}
+  .card h3{font-family:"Archivo",sans-serif;font-size:20px;font-weight:800;margin:0 0 18px}
+  .edu{padding:14px 0;border-top:1px solid var(--line)}
+  .edu:first-of-type{border-top:0;padding-top:2px}
+  .edu .deg{font-weight:700;font-size:17px;line-height:1.4}
+  .edu .where{color:var(--muted);font-size:15px}
+  .edu .yr{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--copper);font-weight:600;float:right;padding-top:3px}
+  .cert{display:flex;align-items:center;gap:14px;padding:13px 0;border-top:1px solid var(--line)}
+  .cert:first-of-type{border-top:0;padding-top:2px}
+  .cert .badge{
+    flex:0 0 auto;width:42px;height:42px;border-radius:8px;display:grid;place-items:center;
+    background:var(--badge-bg);color:var(--badge-ink);
+  }
+  .cert .name{font-weight:700;line-height:1.35}
+  .cert .sub{font-size:13.5px;color:var(--muted)}
+
+  /* contact */
+  .contact-box{background:var(--contact-bg);color:var(--contact-ink);border:1px solid var(--contact-line);border-radius:12px;padding:clamp(28px,4.5vw,48px);transition:background .25s ease,color .25s ease,border-color .25s ease}
+  .contact-box h2{font-family:"Archivo",sans-serif;font-weight:900;letter-spacing:-.02em;font-size:clamp(28px,4vw,42px);line-height:1.12;margin:0 0 14px;color:var(--contact-ink);max-width:18ch}
+  .contact-box p{color:var(--contact-muted);max-width:56ch;margin:0 0 28px;font-size:17.5px}
+  .contact-rows{display:flex;flex-direction:column;gap:12px}
+  .contact-row{
+    display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;
+    border:1px solid var(--contact-line);border-radius:8px;padding:14px 18px;background:var(--contact-card);
+  }
+  .contact-row .label{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--contact-accent);min-width:74px}
+  .contact-row .val{font-weight:700;font-size:17px;text-decoration:none;color:var(--contact-ink);word-break:break-all;min-height:36px;display:inline-flex;align-items:center}
+  .contact-row a.val:hover{text-decoration:underline;text-underline-offset:4px}
+  .copy-btn{
+    margin-left:auto;min-height:40px;padding:8px 16px;border-radius:6px;border:1px solid var(--contact-line);
+    background:transparent;color:var(--contact-ink);font-weight:600;font-size:14.5px;
+  }
+  .copy-btn:hover{background:var(--contact-hover);color:var(--contact-ink)}
+
+  footer{border-top:1px solid var(--line);padding-top:22px;color:var(--muted);font-size:14.5px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+  footer a{min-height:36px;display:inline-flex;align-items:center;font-weight:600}
+
+  .reveal{opacity:1;transform:none}
+  .photo-placeholder{
+    width:118px;height:118px;border-radius:50%;margin-bottom:24px;
+    border:2px dashed var(--copper);background:var(--panel-2);
+    display:grid;place-items:center;text-align:center;
+    font-family:"Archivo",sans-serif;font-weight:900;font-size:36px;color:var(--teal);
+    box-shadow:var(--shadow);object-fit:cover;
+  }
+  @media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none}}
+
+  @media (max-width:1020px){
+    .layout{grid-template-columns:300px minmax(0,1fr)}
+    .facts{grid-template-columns:repeat(2,1fr)}
+    .fact:nth-child(3){border-left:0}
+    .fact:nth-child(n+3){border-top:1px solid var(--line)}
+    .skill-groups{grid-template-columns:1fr}
+    .two-col{grid-template-columns:1fr}
+  }
+  @media (max-width:760px){
+    .layout{grid-template-columns:1fr}
+    .side{position:static;height:auto;padding:36px 24px 28px}
+    nav.side-nav{flex-direction:row;flex-wrap:wrap;margin-bottom:24px}
+    nav.side-nav a{padding:10px 12px}
+    .side-contact{margin-top:0}
+    main{padding:40px 20px 32px}
+    section{margin-bottom:56px}
+    .job{grid-template-columns:1fr;gap:10px}
+    .job.current-job{padding:22px 20px}
+    .side{border-right:0;border-bottom:1px solid var(--sidebar-line)}
+    .copy-btn{margin-left:0}
+  }
+  @media (max-width:430px){
+    .facts{grid-template-columns:1fr}
+    .fact + .fact{border-left:0;border-top:1px solid var(--line)}
+  }
+</style>
+</head>
+<body>
+<div class="layout">
+
+  <aside class="side">
+    <div class="side-top">
+      <div class="monogram" aria-hidden="true">SA</div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Switch to dark mode">
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <span id="themeToggleLabel">Dark mode</span>
+      </button>
+    </div>
+    <p class="hello">Hello, I'm</p>
+    <h1>Syed Zain<br>Ul Abdin</h1>
+    <p class="role">Senior Data Analyst</p>
+    <p class="place">Bengaluru – 560032</p>
+
+    <div class="now">
+      <span class="tag">Currently</span>
+      <p>Data Analyst II at <strong>bswift</strong> — the person my team comes to when a process question needs a straight answer.</p>
+    </div>
+
+    <nav class="side-nav" aria-label="Sections">
+      <a href="#about"><span class="n">01</span> About me</a>
+      <a href="#skills"><span class="n">02</span> What I do</a>
+      <a href="#experience"><span class="n">03</span> Current Role &amp; Companies</a>
+      <a href="#education"><span class="n">04</span> Education &amp; certs</a>
+      <a href="#contact"><span class="n">05</span> Get in touch</a>
+    </nav>
+
+    <div class="side-contact">
+      <a href="mailto:syedabdin22@gmail.com">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        syedabdin22@gmail.com
+      </a>
+      <a href="tel:+919180344963">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        +91 91803 44963
+      </a>
+    </div>
+  </aside>
+
+  <main>
+    <section class="intro reveal" id="about">
+      <!-- Photo placeholder: replace this div with Syed's real photo, e.g. <img src="assets/syed.jpg" alt="Syed Zain Ul Abdin" class="photo-placeholder"> -->
+      <div class="photo-placeholder" role="img" aria-label="Photo placeholder for Syed Zain Ul Abdin">SA</div>
+      <p class="kicker">A finance graduate who ended up in data — and stayed</p>
+      <h2>I turn messy data into <em>decisions people trust.</em></h2>
+      <p>I'm Syed. I studied <strong>Business Administration in Finance</strong>, and somewhere between loan files at Goldman Sachs and risk models at AXA XL, I realised the part of the job I enjoyed most was the data itself — cleaning it, questioning it, and explaining what it actually means.</p>
+      <p>Today I'm a <strong>Data Analyst II at bswift</strong>. My day-to-day is hands-on: data analysis, modelling and risk management, with a lot of MS Excel, risk modelling tools and BI dashboards in between. I like work where accuracy matters and someone is waiting on the answer — that's usually where I do my best.</p>
+      <div class="intro-actions">
+        <a class="btn btn-solid" href="#experience">Where I've worked</a>
+        <a class="btn btn-ghost" href="mailto:syedabdin22@gmail.com">Email me</a>
+      </div>
+    </section>
+
+    <section class="reveal" aria-label="Quick facts">
+      <div class="facts">
+        <div class="fact"><span class="big">bswift</span><span class="small">Current role — Data Analyst II, since Oct 2025</span></div>
+        <div class="fact"><span class="big">2 companies</span><span class="small">Companies worked in — Goldman Sachs, then AXA XL</span></div>
+        <div class="fact"><span class="big">BBA Finance</span><span class="small">Sindhi College, 2020</span></div>
+        <div class="fact"><span class="big">100%</span><span class="small">Accuracy on an extended on-shore support call, validated by BQIP scores</span></div>
+      </div>
+    </section>
+
+    <section id="skills" class="reveal">
+      <div class="sec-head"><span class="no">02</span><h2>What I do</h2></div>
+      <div class="skill-groups">
+        <div class="skill-card">
+          <h3>Reporting &amp; BI</h3>
+          <p class="desc">The dashboards and reports people actually open — built from data I've checked myself.</p>
+          <ul class="chips">
+            <li class="hot">Power BI</li>
+            <li class="hot">SQL</li>
+            <li>MIS Reporting</li>
+            <li>MS Office &amp; Google Workspace</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Quality &amp; risk</h3>
+          <p class="desc">Audits, checks and root-cause work from my insurance and lending years.</p>
+          <ul class="chips">
+            <li>HARTA</li>
+            <li>Loss History Check</li>
+            <li>Root Cause Analysis (RCA) &amp; Quality Audits</li>
+            <li>Quality Analyst &amp; QC Tools</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Keeping operations honest</h3>
+          <p class="desc">SLAs, KPIs and SOPs — the unglamorous numbers that tell you if a process is really working.</p>
+          <ul class="chips">
+            <li>SLA Compliance &amp; KPI Monitoring</li>
+            <li>Process Optimization &amp; SOP Adherence</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="reveal">
+      <div class="sec-head"><span class="no">03</span><h2>Current Role</h2></div>
+      <p class="current-intro">Currently at <strong>bswift</strong> — Data Analyst II, Oct 2025 to Present.</p>
+
+      <article class="job current-job">
+        <div class="when">Oct 2025 — Present</div>
+        <div>
+          <div class="company-head">
+            <span class="company-mark" aria-hidden="true">b</span>
+            <div>
+              <h3>bswift LLC</h3>
+              <p class="org">Data Analyst II</p>
+            </div>
+            <span class="current-tag">Current role</span>
+          </div>
+          <p class="lede">My current role, and the one where I've become the go-to person for process questions on the team.</p>
+          <ul>
+            <li>Owned an extended on-shore support call, resolving 8–10 complex clarifications with 100% accuracy, validated through BQIP scores.</li>
+            <li>Act as SPOC for team queries and process issues — and where I see a workflow or quality improvement, I suggest it.</li>
+            <li>Built Salesforce dashboards and custom reports so the team can see its own numbers clearly.</li>
+            <li>Helped identify Power BI resources for the team.</li>
+            <li>Gave management insights on low-value audits — where the effort wasn't matching the return.</li>
+          </ul>
+          <div class="tools"><span>Salesforce</span><span>Power BI</span><span>BQIP</span><span>SPOC</span></div>
+        </div>
+      </article>
+
+      <div class="sec-head"><span class="no">Before this</span><h2>Companies Worked In</h2></div>
+      <p class="companies-intro">My two previous companies, most recent first — and the role I held at each one.</p>
+
+      <article class="job">
+        <div class="when">2023 — 2025</div>
+        <div>
+          <div class="company-head">
+            <span class="company-mark" aria-hidden="true">AXA</span>
+            <div>
+              <h3>AXA XL</h3>
+              <p class="org">Analyst</p>
+            </div>
+          </div>
+          <p class="lede">Two years in insurance risk modelling — Property and Marine lines — where I learned how much care a single account needs before anyone can price its risk.</p>
+          <ul>
+            <li>Scrubbed and cleansed data across Property &amp; Marine lines of business.</li>
+            <li>Modelled accounts in Risk Browser and Risk Link, with COPE coding and SQL scripts to pull it together.</li>
+            <li>Interpreted slips and handled financial coding, data integration and modelling.</li>
+            <li>Supported pre-bind and post-bind work, renewals and mid-runs.</li>
+            <li>Ran risk modelling system and quality checks, including HARTA and loss history checks.</li>
+            <li>Carried out primary and secondary audits.</li>
+            <li>Modelled at both individual policy and portfolio level using RMS.</li>
+          </ul>
+          <div class="tools"><span>Risk Browser</span><span>Risk Link</span><span>RMS</span><span>SQL</span><span>HARTA</span><span>COPE coding</span></div>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="when">Mar 2023 — Jul 2023</div>
+        <div>
+          <div class="company-head">
+            <span class="company-mark" aria-hidden="true">GS</span>
+            <div>
+              <h3>Goldman Sachs</h3>
+              <p class="org">OPS Consultant — Private Lending Services</p>
+            </div>
+          </div>
+          <p class="lede">Where it started: private lending operations, and a close look at how carefully money has to be handled.</p>
+          <ul>
+            <li>Checked loan documentation and supported loan origination.</li>
+            <li>Worked on loan disbursement, closing and settlement.</li>
+            <li>Kept compliance and risk management in view throughout.</li>
+          </ul>
+          <div class="tools"><span>Private Lending</span><span>Compliance</span><span>Settlement</span></div>
+        </div>
+      </article>
+    </section>
+
+    <section id="education" class="reveal">
+      <div class="sec-head"><span class="no">04</span><h2>Education &amp; certifications</h2></div>
+      <div class="two-col">
+        <div class="card">
+          <h3>Education</h3>
+          <div class="edu">
+            <span class="yr">2020</span>
+            <div class="deg">Bachelor of Business Administration (Finance)</div>
+            <div class="where">Sindhi College</div>
+          </div>
+          <div class="edu">
+            <span class="yr">2017</span>
+            <div class="deg">P.U.C.</div>
+            <div class="where">Indo Asian College</div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Certifications</h3>
+          <div class="cert">
+            <span class="badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M8 17V9"/><path d="M13 17V5"/><path d="M18 17v-7"/></svg></span>
+            <div><div class="name">Microsoft Power BI</div><div class="sub">Dashboards &amp; reporting</div></div>
+          </div>
+          <div class="cert">
+            <span class="badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg></span>
+            <div><div class="name">MySQL</div><div class="sub">Querying &amp; data work</div></div>
+          </div>
+          <div class="cert">
+            <span class="badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19a4.5 4.5 0 1 0-.42-8.98 6 6 0 1 0-11.6 1.6A4 4 0 0 0 6.5 19z"/></svg></span>
+            <div><div class="name">Azure</div><div class="sub">Microsoft cloud platform</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal">
+      <div class="contact-box">
+        <h2>Want to talk data, risk, or reporting?</h2>
+        <p>I'm based in Bengaluru and always happy to talk through a role, a dashboard that isn't behaving, or a process that needs a second pair of eyes. The fastest way to reach me is email.</p>
+        <div class="contact-rows">
+          <div class="contact-row">
+            <span class="label">Email</span>
+            <a class="val" href="mailto:syedabdin22@gmail.com">syedabdin22@gmail.com</a>
+            <button class="copy-btn" id="copyEmail" type="button">Copy email</button>
+          </div>
+          <div class="contact-row">
+            <span class="label">Phone</span>
+            <a class="val" href="tel:+919180344963">+91 91803 44963</a>
+          </div>
+          <div class="contact-row">
+            <span class="label">Based in</span>
+            <span class="val">Bengaluru – 560032</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>Syed Zain Ul Abdin · Senior Data Analyst · Bengaluru</span>
+      <a href="#about">Back to top ↑</a>
+    </footer>
+  </main>
+</div>
+
+<script>
+(function(){
+  // Dark / light toggle — starts from the device setting, choice lasts for this visit
+  var themeToggle = document.getElementById('themeToggle');
+  var themeLabel = document.getElementById('themeToggleLabel');
+  var themeColor = document.getElementById('themeColor');
+  var systemDark = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  function effectiveTheme(){
+    return document.documentElement.getAttribute('data-theme') ||
+      (systemDark && systemDark.matches ? 'dark' : 'light');
+  }
+  function renderToggle(theme){
+    if (!themeToggle) return;
+    var dark = theme === 'dark';
+    themeToggle.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    themeToggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    if (themeLabel) themeLabel.textContent = dark ? 'Light mode' : 'Dark mode';
+    var moon = themeToggle.querySelector('.icon-moon');
+    var sun = themeToggle.querySelector('.icon-sun');
+    if (moon) moon.hidden = dark;
+    if (sun) sun.hidden = !dark;
+    if (themeColor) themeColor.setAttribute('content', dark ? '#07262d' : '#ffffff');
+  }
+  if (themeToggle) {
+    renderToggle(effectiveTheme());
+    themeToggle.addEventListener('click', function(){
+      var next = effectiveTheme() === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      renderToggle(next);
+    });
+    if (systemDark) {
+      var onSystemChange = function(){
+        if (!document.documentElement.getAttribute('data-theme')) renderToggle(effectiveTheme());
+      };
+      if (systemDark.addEventListener) systemDark.addEventListener('change', onSystemChange);
+      else if (systemDark.addListener) systemDark.addListener(onSystemChange);
+    }
+  }
+
+  // Gentle reveal as sections come into view
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.08 });
+    items.forEach(function(el){ io.observe(el); });
+  } else {
+    items.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // Highlight the nav item for the section in view
+  var links = {};
+  document.querySelectorAll('nav.side-nav a').forEach(function(a){
+    links[a.getAttribute('href').slice(1)] = a;
+  });
+  if ('IntersectionObserver' in window) {
+    var spy = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting && links[e.target.id]) {
+          Object.values(links).forEach(function(a){ a.classList.remove('active'); });
+          links[e.target.id].classList.add('active');
+        }
+      });
+    }, { rootMargin: '-35% 0px -55% 0px' });
+    ['about','skills','experience','education','contact'].forEach(function(id){
+      var el = document.getElementById(id);
+      if (el) spy.observe(el);
+    });
+  }
+
+  // Copy email
+  var btn = document.getElementById('copyEmail');
+  if (btn) {
+    btn.addEventListener('click', function(){
+      var email = 'syedabdin22@gmail.com';
+      function done(){ btn.textContent = 'Copied ✓'; setTimeout(function(){ btn.textContent = 'Copy email'; }, 2000); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(done, function(){ fallback(); });
+      } else { fallback(); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = email; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch(e) { btn.textContent = email; }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
